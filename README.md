@@ -120,14 +120,20 @@ Copyright © 2024-PRESENT CCSH
 
 ---
 
-## 🎁 支持与赞赏
+## ☕ 支持与投喂：微信与支付宝赞赏码
 
-如果这个工具对您有帮助，并希望支持项目的持续维护与优化，欢迎通过下方的赞赏码给予鼓励。感谢您的认可！
+脚本完全免费，赞赏纯自愿，不影响任何功能。
 
-![赞赏码](https://raw.githubusercontent.com/CCSH/CCSH/refs/heads/main/ccsh.png)
+<p align="center">
+  <img src="assets/donate-wechat.png" width="260" alt="微信赞赏码" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/donate-alipay.jpg" width="260" alt="支付宝收款码" />
+</p>
 
----
+<p align="center"><sub>微信支付（左）      ·      支付宝（右）</sub></p>
 
+> [!WARNING]
+> 收款码仅用于向作者自愿赞赏。任何第三方以代下载、代部署、内部资源、会员群或官方授权为由收费，均与作者无关。
 **祝您使用愉快！**
 
 [![#](https://img.shields.io/badge/-%E8%BF%94%E5%9B%9E%E9%A1%B6%E9%83%A8-orange.svg)](https://raw.githubusercontent.com/Andyqiu-rm/IPTV/main/README.md#top)
